@@ -34,7 +34,7 @@ public final class MoreFoWorld extends BasePlugin {
                 new PortalListener(this),
                 new RespawnListener(this),
                 new SpawnListener(this),
-                new PaperCommandManager(this, (sender, exception) -> MessageUtils.sendMessage(sender.getSender(), "&c" + exception.getMessage())),
+                new PaperCommandManager(this),
                 CanvasWorldInitializer.isAvailable() ? new CanvasWorldInitializer() : new FoliaWorldInitializer()
         );
     }
