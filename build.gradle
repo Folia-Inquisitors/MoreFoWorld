@@ -25,6 +25,10 @@ def serverVersion = versionFile.text.trim()
 repositories {
     mavenCentral()
     maven {
+        name = "folia-inquistors-repo"
+        url = "https://folia-inquisitors.github.io/FoliaDevBundle/"
+    }
+    maven {
         name = "papermc-repo"
         url = "https://repo.papermc.io/repository/maven-public/"
     }
@@ -49,7 +53,7 @@ configurations.configureEach {
 }
 
 dependencies {
-    paperweight.foliaDevBundle("${serverVersion}.build.+")
+    paperweight.foliaDevBundle("${serverVersion}.fibuild.+")
 
     def core = "4.5.7"
     implementation "me.hsgamer:hscore-bukkit-config:$core"
